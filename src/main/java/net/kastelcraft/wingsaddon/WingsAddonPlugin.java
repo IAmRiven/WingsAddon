@@ -18,6 +18,7 @@ public final class WingsAddonPlugin extends JavaPlugin {
     @Override
     public void onEnable() {
         saveDefaultConfig();
+        migrateOldConfigMessages();
         this.messageManager = new MessageManager(this);
 
         WingsEnchantDetector enchantDetector = new WingsEnchantDetector(this);
@@ -41,6 +42,14 @@ public final class WingsAddonPlugin extends JavaPlugin {
     public void onDisable() {
         if (flightController != null) {
             flightController.disableAll();
+        }
+    }
+
+    private void migrateOldConfigMessages() {
+        if (getConfig().isConfigurationSection("messages")) {
+            getConfig().set("messages", null);
+            saveConfig();
+            getLogger().info("Se ha eliminado la sección antigua 'messages' de config.yml. Ahora los mensajes se configuran en messages.yml.");
         }
     }
 }

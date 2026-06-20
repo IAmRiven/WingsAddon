@@ -26,7 +26,11 @@ Plugin Spigot/Paper que añade el comportamiento del encantamiento **Wings** par
 
 ## Mensajes
 
-El plugin genera `plugins/WingsAddon/messages.yml` automáticamente. Ahí puedes configurar el prefijo y todos los mensajes, por ejemplo:
+El plugin genera `plugins/WingsAddon/messages.yml` automáticamente. Ahí puedes configurar el prefijo y todos los mensajes.
+
+Los mensajes **ya no van en `config.yml`**. Si actualizas desde una versión antigua, el plugin eliminará automáticamente la sección vieja `messages:` de `config.yml` al iniciar.
+
+Ejemplo:
 
 ```yml
 prefix: "&8[&6KC&8] &r"
