@@ -1,0 +1,5 @@
+enchantment-name: "wings"
+check-interval-ticks: 20
+require-armor: true
+armor-slots:
+  - BOOTS

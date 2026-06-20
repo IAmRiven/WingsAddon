@@ -1,0 +1,9 @@
+net\kastelcraft\wingsaddon\message\MessageManager.class
+net\kastelcraft\wingsaddon\enchant\WingsEnchantDetector.class
+net\kastelcraft\wingsaddon\flight\FlightController.class
+net\kastelcraft\wingsaddon\command\WingsAddonCommand.class
+net\kastelcraft\wingsaddon\flight\FlightController$PreviousFlightState.class
+net\kastelcraft\wingsaddon\WingsAddonPlugin.class
+net\kastelcraft\wingsaddon\listener\PlayerStateListener.class
+net\kastelcraft\wingsaddon\enchant\WingsEnchantDetector$ArmorSlot.class
+net\kastelcraft\wingsaddon\region\ProtectionStonesRegionChecker.class

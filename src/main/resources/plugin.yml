@@ -1,0 +1,19 @@
+name: WingsAddon
+version: ${project.version}
+main: net.kastelcraft.wingsaddon.WingsAddonPlugin
+api-version: '1.20'
+author: IAmRiven
+description: Añadir un encantamiento de alas para volar dentro de regiones protegidas.
+depend:
+  - ProtectionStones
+softdepend:
+  - AdvancedEnchantments
+commands:
+  wingsaddon:
+    description: WingsAddon administrative command.
+    usage: /<command> reload
+    permission: wingsaddon.admin
+permissions:
+  wingsaddon.admin:
+    description: Allows reloading WingsAddon.
+    default: op

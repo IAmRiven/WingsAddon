@@ -1,0 +1,11 @@
+prefix: "&8[&6KC&8] &r"
+
+settings:
+  send-flight-enabled: true
+  send-flight-disabled: true
+
+messages:
+  flight-enabled: "&aSe ha activado el vuelo por entrar a una zona protegida donde tienes permisos."
+  flight-disabled: "&cSe ha desactivado el vuelo porque has salido de una zona protegida donde tenias permisos."
+  reloaded: "&aWingsAddon recargado correctamente."
+  usage: "&eUso: /{label} reload"

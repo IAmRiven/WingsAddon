@@ -1,0 +1,14 @@
+# Copia y pega este bloque dentro de plugins/AdvancedEnchantments/enchantments.yml
+# El plugin WingsAddon controla el vuelo; AdvancedEnchantments solo necesita registrar/aplicar el encantamiento.
+wings:
+  display: '%group-color%Wings'
+  description: "Podrás volar mientras estés en una región\ndonde seas dueño o miembro."
+  applies-to: 伊
+  type: EFFECT_STATIC
+  group: GODLIKE
+  applies:
+    - ALL_BOOTS
+  levels:
+    '1':
+      time: 1
+      effects: []
